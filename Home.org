@@ -1,0 +1,6 @@
+A Tornado based Python 2 client for NATS
+
+https://pypi.python.org/pypi/nats-client/0.5.2
+
+: pip install nats-client
+
