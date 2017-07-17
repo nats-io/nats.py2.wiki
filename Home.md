@@ -1,0 +1,1 @@
+A Python 2 client for NATS
