@@ -1,5 +1,5 @@
 
-- Get a `pypi` account
+- Get a =pypi= account
 
 - Configure =~/.pypirc= with your creds
 
